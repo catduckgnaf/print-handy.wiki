@@ -1,3 +1,5 @@
+![Print Buddy](print-buddy-logo.png)
+
 Welcome to the Print Buddy wiki. Print Buddy prepares and manages 3D prints from Discord, with an explicit confirmation before anything starts printing.
 
 ## Start here
