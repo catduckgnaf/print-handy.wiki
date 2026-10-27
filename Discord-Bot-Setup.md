@@ -1,8 +1,6 @@
 # Discord bot setup
 
-Follow the [versioned Discord bot setup guide](https://github.com/catduckgnaf/print-buddy/blob/main/docs/DISCORD-BOT-SETUP.md). It covers application creation, bot permissions, safe token storage and supported configuration.
-
-The complete first-launch, offline verification and troubleshooting expansion is pending in [the setup-guide pull request](https://github.com/catduckgnaf/print-buddy/compare/main...fix/161-discord-setup-guide). Until merged, use the [proposed guide](https://github.com/catduckgnaf/print-buddy/blob/fix/161-discord-setup-guide/docs/DISCORD-BOT-SETUP.md) for those additional steps. This is documentation, not a deployed service change.
+Follow the [versioned Discord bot setup guide](https://github.com/catduckgnaf/print-buddy/blob/main/docs/DISCORD-BOT-SETUP.md). It covers application creation, bot permissions, safe token storage and supported configuration, including the first launch and health checks.
 
 Installation prerequisites: [Docker](https://github.com/catduckgnaf/print-buddy/blob/main/docs/DOCKER.md), [standalone bot](https://github.com/catduckgnaf/print-buddy/blob/main/docs/STANDALONE.md), or [Hermes installation](https://github.com/catduckgnaf/print-buddy/blob/main/docs/INSTALL.md).
 
