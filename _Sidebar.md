@@ -1,6 +1,6 @@
-**Print Buddy wiki**
+**Print Handy wiki**
 
 - [Home](Home)
-- [Documentation site](https://catduckgnaf.github.io/print-buddy-docs/)
+- [Documentation site](https://catduckgnaf.github.io/print-handy-docs/)
 - [Discord bot setup](Discord-Bot-Setup)
-- [Repo documentation](https://github.com/catduckgnaf/print-buddy/tree/main/docs)
+- [Repo documentation](https://github.com/catduckgnaf/print-handy/tree/main/docs)
