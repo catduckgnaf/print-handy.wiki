@@ -11,3 +11,4 @@ Welcome to the Print Handy wiki. Print Handy prepares and manages 3D prints from
 ## Pages
 
 - [Discord bot setup](Discord-Bot-Setup)
+- [Device best practices](Device-Best-Practices): per-printer recommended settings, starting with the AD5X on ZMod.
