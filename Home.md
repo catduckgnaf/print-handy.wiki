@@ -7,7 +7,7 @@ Welcome to the Print Handy wiki. Print Handy prepares and manages 3D prints from
 - [Documentation site](https://catduckgnaf.github.io/print-handy-docs/) — the full Print Handy documentation on GitHub Pages: installation, printers, configuration and troubleshooting.
 - [Discord bot setup](Discord-Bot-Setup) — create your Discord application and bot, invite it to your server, and hand Print Handy the token and IDs safely. Do this first.
 - [Documentation in the repo](https://github.com/catduckgnaf/print-handy/tree/main/docs) — the versioned guides (installation, standalone bot, Docker, printers) live with the code.
-- [Web UI](https://catduckgnaf.github.io/print-handy-docs/webui) — optional local status and settings page. It is off until you turn it on, and it does not start, pause, or cancel a print. The same page includes the read-only designs catalog and a read-only sliced-layer view.
+- [Web UI](https://catduckgnaf.github.io/print-handy-docs/webui) — local status and settings page, on by default in the Docker container (port 8088). The first visit opens a setup page: set a password, or confirm it stays open on your network. Pause, resume, cancel and temperature controls are off until you turn them on, and it never starts a print. The same page includes the read-only designs catalog and a read-only sliced-layer view.
 
 ## Pages
 
